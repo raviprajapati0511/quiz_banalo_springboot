@@ -1,0 +1,42 @@
+.question-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  margin-bottom: 1.5rem;
+}
+
+.question-card h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  font-size: 1.25rem;
+}
+
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-item {
+  padding: 1rem;
+  border: 2px solid #e0e6ed;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #fafbfc;
+  font-size: 1rem;
+}
+
+.option-item:hover {
+  border-color: #3498db;
+  background: #f0f7fc;
+}
+
+.option-item.selected {
+  border-color: #3498db;
+  background: #3498db;
+  color: white;
+  font-weight: 500;
+}
